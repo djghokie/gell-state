@@ -1,0 +1,17 @@
+{
+  "name": "gell-state",
+  "version": "0.0.1",
+  "description": "gell-based object state managment",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --recursive"
+  },
+  "keywords": [
+    "gell"
+  ],
+  "author": "Daniel Gay",
+  "license": "ISC",
+  "devDependencies": {
+    "lodash": "^4.17.21"
+  }
+}
