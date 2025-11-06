@@ -1,7 +1,6 @@
-const assert = require('assert');
-const _ = require('lodash');
-
-const materialize = require('../../materialize');
+import assert from 'node:assert';
+import _ from 'lodash';
+import * as materialize from '../../materialize.js';
 
 describe('state materialize', function() {
 	describe('all', function() {

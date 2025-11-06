@@ -1,4 +1,4 @@
-const State = require('./state');
+import State from './state.js';
 
 /**
  * NOTE: dummy State is used here to re-use iterable logic in State._attributeValue
@@ -60,4 +60,4 @@ const collections = {
 
 }
 
-module.exports = collections;
+export default collections;

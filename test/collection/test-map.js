@@ -1,7 +1,6 @@
-const assert = require('assert');
-const _ = require('lodash');
-
-const collections = require('../../collection');
+import assert from 'node:assert';
+import _ from 'lodash';
+import collections from '../../collection.js';
 
 describe('map state', function() {
 

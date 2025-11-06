@@ -1,4 +1,4 @@
-const State = require('./state');
+import State from './state.js';
 
 const ACTOR_SOURCE = '__source';
 
@@ -6,7 +6,7 @@ const ACTOR_SOURCE = '__source';
  * Implements a "projection" of a source State
  * 	- helper methods are included for common use cases
  */
-module.exports = class Projection extends State {
+export default class Projection extends State {
 
 	constructor(source_=new State()) {
 		super();

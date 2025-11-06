@@ -1,10 +1,8 @@
-const assert = require('assert');
-const _ = require('lodash');
-
-const State = require('../../state');
-
-const collections = require('../../collection');
-const materialize = require('../../materialize');
+import assert from 'node:assert';
+import _ from 'lodash';
+import State from '../../state.js';
+import collections from '../../collection.js';
+import * as materialize from '../../materialize.js';
 
 describe('set state', function() {
 

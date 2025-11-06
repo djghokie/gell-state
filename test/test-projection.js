@@ -1,10 +1,9 @@
-const assert = require('assert');
-
-const Projection = require('../projection');
-const State = require('../state');
+import assert from 'node:assert';
+import Projection from '../projection.js';
+import State from '../state.js';
 
 describe('projection', function() {
-	let projection_;
+	let source_, projection_;
 
 	beforeEach(function() {
 		source_ = new State();

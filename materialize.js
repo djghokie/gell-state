@@ -1,4 +1,4 @@
-const State = require('./state');
+import State from './state.js';
 
 /**
  * 
@@ -35,6 +35,6 @@ function all(s$, _s) {
 	return s;
 }
 
-module.exports = {
+export {
 	all
-}
+};

@@ -1,6 +1,5 @@
-const assert = require('assert');
-
-const State = require('..');
+import assert from 'node:assert';
+import State from '../state.js';
 
 describe('state', function() {
 	let state;
@@ -21,7 +20,7 @@ describe('state', function() {
 		});
 		
 		it('accessing state attribute is not recommended', function() {
-			s = state._state;
+			const s = state._state;
 		})
 		
 	})

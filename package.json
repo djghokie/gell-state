@@ -2,7 +2,14 @@
   "name": "gell-state",
   "version": "0.0.1",
   "description": "gell-based object state managment",
+  "type": "module",
   "main": "index.js",
+  "exports": {
+    ".": "./state.js",
+    "./collection": "./collection.js",
+    "./materialize": "./materialize.js",
+    "./projection": "./projection.js"
+  },
   "scripts": {
     "test": "mocha --recursive"
   },
