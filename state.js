@@ -283,6 +283,18 @@ class State {
 		return isFunction(attr.snapshot) ? attr.snapshot(actor) : attr;
 	}
 
+    $() {
+        return this.snapshot(...arguments);
+    }
+
+    $attr() {
+        return this.snapshotAttribute(...arguments);
+    }
+
+    $part() {
+        return this.snapshotPartial(...arguments);
+    }
+
 }
 
 module.exports = State

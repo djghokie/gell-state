@@ -393,4 +393,55 @@ describe('state', function() {
 		})
 	})
 
+    describe('snapshot aliases', function() {
+        beforeEach(function() {
+            state = new State();
+			
+            state.set('foo', 'bar');
+            state.set('gello', 'world!', 'a');
+        })
+
+        describe('full snapshot', function() {
+            it('without actor', function() {
+                const state$ = state.$();
+
+                assert.deepStrictEqual(state$, { foo: 'bar' });
+            })
+
+            it('with actor', function() {
+                const state$ = state.$('a');
+
+                assert.deepStrictEqual(state$, { foo: 'bar', gello: 'world!' });
+            })
+        })
+
+        describe('single attribute', function() {
+            it('without actor', function() {
+                const foo$ = state.$attr('foo');
+
+                assert.deepStrictEqual(foo$, 'bar');
+            })
+
+            it('with actor', function() {
+                const gello$ = state.$attr('gello', 'a');
+
+                assert.deepStrictEqual(gello$, 'world!');
+            })
+        })
+
+        describe('partial', function() {
+            it('without actor', function() {
+                const part$ = state.$part(['foo', 'gello']);
+
+                assert.deepStrictEqual(part$, { foo: 'bar' });
+            })
+
+            it('with actor', function() {
+                const part$ = state.$part(['foo', 'gello'], 'a');
+
+                assert.deepStrictEqual(part$, { foo: 'bar', gello: 'world!' });
+            })
+        })
+    })
+
 })
